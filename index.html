@@ -368,6 +368,15 @@ button.photo-card:hover{transform:translateY(-4px)}
       </section>
     </section>
 
+    </section>
+
+<section class="paper" aria-label="Videos of Fazeela">
+  <h2>My favorite <em>moments</em></h2>
+  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:1rem">
+    <video controls playsinline preload="metadata" src="videos/video-1.mp4" poster="videos/video-1.jpg" style="width:min(100%,20rem);border-radius:12px"></video>
+    <video controls playsinline preload="metadata" src="videos/video-2.mp4" poster="videos/video-2.jpg" style="width:min(100%,20rem);border-radius:12px"></video>
+  </div>
+</section>
     <section class="finale" aria-labelledby="wish-title">
       <div class="cake" id="cake" aria-hidden="true">
         <div class="cake-base"></div><div class="cake-top"></div><div class="candle"></div><div class="flame"></div>
@@ -398,7 +407,9 @@ button.photo-card:hover{transform:translateY(-4px)}
 <script>
   // Add her photos here. Each path is relative to this HTML file.
   // Example: { src: "photos/fazeela-01.jpg", alt: "Fazeela smiling", position: "50% 35%" },
-  const photos = [
+   const photos = [
+    { src: "photos/fazeela-1.jpg", alt: "Fazeela smiling in pink", position: "50% 25%" },
+    { src: "photos/fazeela-2.jpg", alt: "Fazeela smiling in blue polka dots", position: "50% 5%" },
   ];
 
   const byId = (id) => document.getElementById(id);
